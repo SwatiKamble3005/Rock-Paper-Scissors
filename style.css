@@ -1,0 +1,122 @@
+/* Reset & center */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+h1 {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  color: #fff;
+  height: 5rem;
+  line-height: 5rem;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  letter-spacing: 2px;
+}
+
+/* Choices Container */
+.choices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 5rem;
+}
+
+/* Individual Choice */
+.choice {
+  height: 165px;
+  width: 165px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+  background: linear-gradient(145deg, #ffecd2, #fcb69f);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.choice:hover {
+  cursor: pointer;
+  transform: scale(1.15);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  border: 3px solid #fff;
+  background: linear-gradient(145deg, #f093fb, #f5576c);
+}
+
+/* Images inside choices */
+img {
+  height: 150px;
+  width: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+.choice:hover img {
+  transform: scale(1.05);
+}
+
+/* Score Board */
+.score-board {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  margin-top: 3rem;
+  gap: 5rem;
+}
+
+.score {
+  background: linear-gradient(145deg, #43cea2, #185a9d);
+  color: #fff;
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.score:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+#user-score,
+#comp-score {
+  font-size: 4rem;
+  transition: color 0.3s;
+}
+
+/* Message Container */
+.msg-container {
+  margin-top: 5rem;
+  display: flex;
+  justify-content: center;
+}
+
+#msg {
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: #fff;
+  font-size: 2rem;
+  display: inline-block;
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+  min-width: 350px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.25);
+  transition: all 0.4s, transform 0.3s;
+}
+
+/* Animate message only via CSS hover or active effect */
+#msg:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Optional: Different color for draw message */
+.draw-msg {
+  background: linear-gradient(135deg, #2193b0, #6dd5ed);
+}
